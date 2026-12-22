@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "ccgraph": {
+            "type": "http",
+            "url": "https://ccgraph.com/mcp"
+        }
+    }
+}

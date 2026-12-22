@@ -1,0 +1,16 @@
+{
+    "name": "ccgraph",
+    "description": "The CCGraph plugin: backlinks at the level of domains from the Common Crawl web graph.",
+    "owner": {
+        "name": "CCGraph",
+        "email": "info@ccgraph.com",
+        "url": "https://ccgraph.com"
+    },
+    "plugins": [
+        {
+            "name": "ccgraph",
+            "source": "./",
+            "description": "Backlinks at the level of domains from the Common Crawl web graph: which domains link to a site, its authority and how its links have changed since 2017."
+        }
+    ]
+}

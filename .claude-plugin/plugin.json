@@ -1,0 +1,24 @@
+{
+    "name": "ccgraph",
+    "version": "0.1.0",
+    "description": "Backlinks at the level of domains from the Common Crawl web graph: which domains link to a site, its authority and how its links have changed since 2017.",
+    "author": {
+        "name": "Siarhei Kulich",
+        "email": "info@ccgraph.com",
+        "url": "https://ccgraph.com"
+    },
+    "homepage": "https://ccgraph.com/mcp",
+    "repository": "https://github.com/CCGraph/skills",
+    "license": "MIT",
+    "keywords": [
+        "backlinks",
+        "referring-domains",
+        "seo",
+        "common-crawl",
+        "web-graph"
+    ],
+    "documentationUrl": "https://ccgraph.com/docs/mcp",
+    "supportUrl": "mailto:info@ccgraph.com",
+    "privacyPolicyUrl": "https://ccgraph.com/privacy",
+    "termsOfServiceUrl": "https://ccgraph.com/terms"
+}
